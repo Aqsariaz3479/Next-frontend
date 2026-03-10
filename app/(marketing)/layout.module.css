@@ -1,0 +1,42 @@
+.nav{
+    background-color: #141414;
+    display: flex;
+    justify-content:space-between;
+    padding: 20px;
+    color: white;
+}
+.link{
+    display: flex;
+    gap: 30px;
+    margin-right: 100px;
+}
+.div{
+    text-align: center;
+}
+.footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #eee;
+}
+.container{
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar{
+    width: 250px;
+    background-color:  #111827;
+    padding: 20px;
+}
+.navbar{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.links{
+    /* color: white; */
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+.links:hover{
+    color: #9ca3af;
+}
